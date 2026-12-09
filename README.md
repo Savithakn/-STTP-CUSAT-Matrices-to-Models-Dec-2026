@@ -10,7 +10,7 @@ Lecture slides by **Dr. Savitha K N**, Assistant Professor, Mahatma Gandhi Govt.
 | Day | Topic | Slides |
 |-----|-------|--------|
 | Day 2 (8 December 2026) | Neural Network Architecture | [Day 2 folder](Day%202/) |
-| Day 4 | *to be added* | — |
+| Day 4 (10 December 2026) | Recurrent Neural Networks (Sessions 1 and 2) | [Day 4 folder](Day%204/) |
 
 ## Day 2: Neural Network Architecture
 
@@ -25,6 +25,24 @@ Lecture slides by **Dr. Savitha K N**, Assistant Professor, Mahatma Gandhi Govt.
 - How a network learns: the loss and gradient descent
 - A live demo with [TensorFlow Playground](https://playground.tensorflow.org)
 
-## Day 4
+## Day 4: Recurrent Neural Networks
 
-| Day 4 (10 December 2026) | Recurrent Neural Networks (Sessions 1 and 2) | [Day 4 folder](Day%204/) |
+One running example throughout: predicting tomorrow's temperature from the last three days of weather.
+
+**Session 1: Memory and the forward pass**
+- Why sequences need a model with memory: order matters
+- From the MLP to the RNN: the recurrent idea and the hidden state
+- The RNN unrolled over time, with neurons, weights and biases
+- One time step: the equations, in matrix form, beside the MLP
+- Why tanh is used for the memory
+- Parameter sharing: the same weights every day
+- A worked example over three days, and the loss
+
+**Session 2: Backpropagation through time (BPTT)**
+- The idea of BPTT: backpropagation on the unrolled network
+- The same three rules as the MLP, along the chain
+- Every gradient step by step, with the chain rule and dimension checks
+- Why the gradients of shared weights add over the days
+- All formulas at once, and a batch of m sequences
+- Batch examples: several weather stations, and sliding windows on one long record
+- Vanishing and exploding gradients, and the remedies (gradient clipping, LSTM and GRU)
