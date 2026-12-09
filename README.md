@@ -27,4 +27,4 @@ Lecture slides by **Dr. Savitha K N**, Assistant Professor, Mahatma Gandhi Govt.
 
 ## Day 4
 
-Slides will be added here.
+| Day 4 (10 December 2026) | Recurrent Neural Networks (Sessions 1 and 2) | [Day 4 folder](Day%204/) |
