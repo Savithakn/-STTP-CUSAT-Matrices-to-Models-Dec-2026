@@ -3,14 +3,20 @@
 **Short-Term Training Programme (STTP)**
 Department of Mathematics, Cochin University of Science and Technology (CUSAT)
 
-Lecture slides by **Dr. Savitha K N**, Assistant Professor, Mahatma Gandhi Govt. Arts College, Mahe.
+Coordinator: **Dr Linu Pinto**, Assistant Professor, Department of Mathematics, CUSAT.
+Full notes for all sessions: [github.com/linupinto/STTP-MTM-Dec2026](https://github.com/linupinto/STTP-MTM-Dec2026)
+
+Lecture slides for Days 2 and 4 by **Dr. Savitha K N**, Assistant Professor, Mahatma Gandhi Govt. Arts College, Mahe.
 
 ## Lectures
 
-| Day | Topic | Slides |
-|-----|-------|--------|
-| Day 2 (8 December 2026) | Neural Network Architecture | [Day 2 folder](Day%202/) |
-| Day 4 (10 December 2026) | Recurrent Neural Networks (Sessions 1 and 2) | [Day 4 folder](Day%204/) |
+| Day | Date | Topic | Lecturer | Slides |
+|---|---|---|---|---|
+| Day 1 | 7 December 2026| | Dr Linu Pinto | — |
+| Day 2 | 8 December 2026 | Neural Network Architecture | Dr Savitha K N | [Day 2 folder](Day%202/) |
+| Day 3 | 9 December 2026|  | Dr Linu Pinto | — |
+| Day 4 | 10 December 2026 | Recurrent Neural Networks (Sessions 1 and 2) | Dr Savitha K N | [Day 4 folder](Day%204/) |
+| Day 5 | 11 December 2026 |  | Dr Linu Pinto | — |
 
 ## Day 2: Neural Network Architecture
 
