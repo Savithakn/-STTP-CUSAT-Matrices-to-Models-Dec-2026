@@ -13,12 +13,12 @@ Lecture slides for Days 2 and 4 by **Dr. Savitha K N**, Assistant Professor, Mah
 | Day | Date | Topic | Lecturer | Slides |
 |---|---|---|---|---|
 | Day 1 | 7 December 2026| | Dr Linu Pinto | — |
-| Day 2 | 8 December 2026 | Neural Network Architecture | Dr Savitha K N | [Day 2 folder](Day%202/) |
+| Day 2 | 8 December 2026 | Neural Network Architecture (Sessions 1 and 2) | Dr Savitha K N | [Day 2 folder](Day%202/) |
 | Day 3 | 9 December 2026|  | Dr Linu Pinto | — |
 | Day 4 | 10 December 2026 | Recurrent Neural Networks (Sessions 1 and 2) | Dr Savitha K N | [Day 4 folder](Day%204/) |
 | Day 5 | 11 December 2026 |  | Dr Linu Pinto | — |
 
-## Day 2: Neural Network Architecture
+## Day 2: Neural Network Architecture (4 hrs)
 
 - What a neural network and a multilayer perceptron (MLP) are
 - A worked example: a small network on real-world style data
@@ -31,7 +31,7 @@ Lecture slides for Days 2 and 4 by **Dr. Savitha K N**, Assistant Professor, Mah
 - How a network learns: the loss and gradient descent
 - A live demo with [TensorFlow Playground](https://playground.tensorflow.org)
 
-## Day 4: Recurrent Neural Networks
+## Day 4: Recurrent Neural Networks (4 hrs)
 
 One running example throughout: predicting tomorrow's temperature from the last three days of weather.
 
